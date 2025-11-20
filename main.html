@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <!-- Мета-информация и настройки страницы -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя первая страница</title>
+    <style>
+        /* Внутренние стили CSS */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Заголовки -->
+        <h1>Привет, мир!</h1>
+        <h2>Это моя первая HTML-страница</h2>
+        
+        <!-- Параграф текста -->
+        <p>HTML (HyperText Markup Language) - это стандартный язык разметки для создания веб-страниц.</p>
+        
+        <!-- Ссылка -->
+        <p>Посетите <a href="https://example.com" target="_blank">Example.com</a> для дополнительной информации.</p>
+        
+        <!-- Изображение -->
+        <img src="https://via.placeholder.com/400x200" alt="Пример изображения" width="400">
+        
+        <!-- Маркированный список -->
+        <h3>Преимущества HTML:</h3>
+        <ul>
+            <li>Простота изучения</li>
+            <li>Поддержка всеми браузерами</li>
+            <li>Основа веб-разработки</li>
+        </ul>
+        
+        <!-- Нумерованный список -->
+        <h3>Как создать HTML-страницу:</h3>
+        <ol>
+            <li>Создать файл с расширением .html</li>
+            <li>Добавить базовую структуру HTML</li>
+            <li>Наполнить контентом</li>
+        </ol>
+        
+        <!-- Форма -->
+        <h3>Обратная связь:</h3>
+        <form action="/submit" method="post">
+            <label for="name">Имя:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+            
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            
+            <label for="message">Сообщение:</label><br>
+            <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+            
+            <input type="submit" value="Отправить">
+        </form>
+        
+        <!-- Таблица -->
+        <h3>Пример таблицы:</h3>
+        <table border="1">
+            <tr>
+                <th>Тег</th>
+                <th>Описание</th>
+            </tr>
+            <tr>
+                <td>&lt;html&gt;</td>
+                <td>Определяет HTML-документ</td>
+            </tr>
+            <tr>
+                <td>&lt;head&gt;</td>
+                <td>Содержит метаинформацию</td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
